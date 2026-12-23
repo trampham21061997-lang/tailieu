@@ -626,11 +626,18 @@ body{background:
 .hero-duck{display:block;width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:5px solid #fff;box-shadow:0 6px 0 var(--salmon),0 20px 30px -14px rgba(63,106,54,.6)}
 @media(min-width:761px){.hero-duck{width:190px;height:190px}}
 .hero-duck{display:none!important}
+
+.freebox{position:relative;display:flex;gap:14px;align-items:center;background:#FFF8E1;border:2px solid var(--orange,#E3A04A);border-radius:18px;padding:18px 16px 16px;margin:6px 0 18px;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+.freebox .fb-tag{position:absolute;top:-12px;left:16px;background:#E0526B;color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.06em;padding:4px 12px;border-radius:999px}
+.freebox h3{margin:2px 0 6px;font-size:1.15rem;color:var(--ink,#1B1B1B)}
+.freebox h3 small{display:block;font-weight:500;font-size:.82rem;color:var(--ink-3,#6b6b6b);margin-top:2px}
+.freebox p{margin:0 0 12px;font-size:.95rem;line-height:1.5;color:var(--ink-2,#444)}
+.freebox .btn{display:inline-block}
 </style>
 </head>
 <body>
 
-<div class="topbar"><div class="wrap"><span>Mua 2 gói giảm 10%, 3 gói giảm 15% + tặng bộ đề thi mô phỏng 4 cấp</span><a href="#uu-dai">Xem ưu đãi</a></div></div>
+<div class="topbar"><div class="wrap"><span>Mua 2 gói giảm 10%, 3 gói giảm 15% · Phòng thi thử HSK miễn phí khi vào nhóm Zalo</span><a href="#uu-dai">Xem ưu đãi</a></div></div>
 
 <nav class="nav">
   <div class="wrap">
@@ -658,7 +665,7 @@ body{background:
       </div>
       <div class="hero-stats">
         <a href="#bang-gia"><b>Từ 129.000đ</b><span>Chọn gói, bắt đầu ngay</span></a>
-        <a href="#uu-dai"><b>Mua 2 gói giảm 10%, 3 gói giảm 15%</b><span>Tặng thêm bộ đề thi mô phỏng</span></a>
+        <a href="#uu-dai"><b>Mua 2 gói giảm 10%, 3 gói giảm 15%</b><span>Phòng thi thử HSK: miễn phí</span></a>
         <a href="#bang-gia"><b>Có hỗ trợ sau mua</b><span>Trâm hướng dẫn qua Zalo</span></a>
         <a href="https://zaloapp.com/qr/p/1osotgvv531g0" target="_blank" rel="noopener"><b>Hỏi Trâm qua Zalo</b><span>Được tư vấn gói hợp lớp</span></a>
       </div>
@@ -675,12 +682,20 @@ body{background:
       <p>Tất cả các gói đều thanh toán một lần, dùng mãi mãi, không giới hạn số bài, số lớp.</p>
     </div>
 
+    <div class="freebox" id="mien-phi">
+      <span class="fb-tag">MIỄN PHÍ</span>
+      <div class="fb-body">
+        <h3>Phòng thi thử HSK <small>(bộ đề mô phỏng HSK1–4, form 3.0)</small></h3>
+        <p>Thi như thật: bài nghe phát liên tục, đồng hồ đếm ngược, hết giờ tự nộp bài, có điểm và đáp án ngay. Ai muốn dùng chỉ cần tham gia nhóm Zalo của Trâm là nhận được, không cần mua gói nào.</p>
+        <a class="btn btn-primary" href="https://zalo.me/g/a6aovn37fel41l7ernfo" target="_blank" rel="noopener">Vào nhóm Zalo nhận miễn phí</a>
+      </div>
+    </div>
+
     <div class="filters" id="filters">
       <button class="on" data-f="all">Tất cả gói</button>
       <button data-f="soan">Soạn bài giảng</button>
       <button data-f="baitap">Giao bài tập</button>
       <button data-f="tuvung">Học từ vựng</button>
-      <button data-f="thi">Thi thử HSK</button>
       <button data-f="profile">Profile giáo viên</button>
       <button data-f="hsk3">Khung HSK 3.0</button>
       <button data-f="diemdanh">Điểm danh lớp</button>
@@ -712,7 +727,7 @@ body{background:
       <p>Những ưu đãi Trâm dành cho giáo viên mua gói Skill.</p>
     </div>
     <div class="promo-grid">
-      <div class="pc big"><span class="g">双</span><h3>Mua 2 gói giảm 10%, mua 3 gói giảm 15% và tặng bộ đề thi mô phỏng 4 cấp</h3><p>Chọn 2 gói được trừ 10% tổng đơn, chọn 3 gói trở lên được trừ 15%, và nhận thêm bộ đề thi mô phỏng 4 cấp. Phép tính hiện rõ ngay khi thanh toán.</p></div>
+      <div class="pc big"><span class="g">双</span><h3>Mua 2 gói giảm 10%, mua 3 gói giảm 15%</h3><p>Chọn 2 gói được trừ 10% tổng đơn, chọn 3 gói trở lên được trừ 15%. Phép tính hiện rõ ngay khi thanh toán.</p></div>
       <div class="pc"><span class="g">礼</span><h3>Gói Skill tặng bộ PPT truyền thống</h3><p>Bản tiếng Anh và bản tiếng Việt, dùng được ngay trên lớp.</p></div>
       <div class="pc"><span class="g">荐</span><h3>Giới thiệu bạn bè, giảm 50%</h3><p>Bạn giới thiệu người mua, bạn được giảm 50% giá bộ Skill mới ra mắt tiếp theo.</p></div>
       <div class="pc"><span class="g">旧</span><h3>Khách cũ: inbox để được giảm giá riêng</h3><p>Bạn đã từng mua gói của Trâm? Nhắn Zalo cho Trâm để nhận mức giảm giá riêng cho khách cũ.</p></div>
@@ -968,7 +983,7 @@ body{background:
      pkgMsg:'Skill soạn giáo trình 3.0 mới nhất (529.000đ)', demos:[]}
   ];
   var SOLD = {'pkg-3':1,'pkg-1':1};
-  var ORDER = ['pkg-4','pkg-11','pkg-2','pkg-10','pkg-9','pkg-5','pkg-8','pkg-7','pkg-3','pkg-1'];
+  var ORDER = ['pkg-4','pkg-11','pkg-2','pkg-9','pkg-5','pkg-8','pkg-7','pkg-3','pkg-1'];
   var byId = {}; PLANS.forEach(function(p){ byId[p.id]=p; });
 
   var esc = function(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); };
@@ -1105,7 +1120,7 @@ body{background:
   var addons = [], mauSel = [], mauSel2 = null;
   var num = function(p){ return parseInt(String(byId[p].price).replace(/\D/g,''),10); };
   var money = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'đ'; };
-  var UPORDER = ['pkg-5','pkg-10','pkg-2','pkg-11','pkg-9','pkg-3','pkg-1','pkg-7','pkg-8','pkg-4'];
+  var UPORDER = ['pkg-5','pkg-2','pkg-11','pkg-9','pkg-3','pkg-1','pkg-7','pkg-8','pkg-4'];
   function cart(){ return [current].concat(addons); }
   function mauName(){ var m=(MAU['pkg-4']||[]).filter(function(x){return mauSel.indexOf(x.n)>=0&&!x.sold;}).map(function(x){return x.n;}); return m.length?m.join(' + '):null; }
   function extraMau(){ if(cart().indexOf('pkg-4')<0) return 0; var n=(MAU['pkg-4']||[]).filter(function(x){return mauSel.indexOf(x.n)>=0&&!x.sold;}).length; return Math.max(0,n-1); }
@@ -1114,7 +1129,6 @@ body{background:
     var g=[];
     c.forEach(function(id){ if(byId[id].bonus) g.push(byId[id].bonus.replace(/^Tặng kèm:?\s*/i,'').replace(/^Tặng\s*/i,'')); });
     g.push('Bộ PPT truyền thống (bản tiếng Anh + tiếng Việt)');
-    if((c.length+extraMau())>=2 && c.indexOf('pkg-10')<0) g.push('Bộ đề thi mô phỏng 4 cấp (trị giá 299.000đ, vì bạn mua từ 2 gói)');
     return g;
   }
   function calc(){
@@ -1125,7 +1139,7 @@ body{background:
     var em = emailEl.value.trim() || '...', k = calc(), c=k.c;
     var parts = c.map(function(id){ var t = byId[id].pkgMsg; if(id==='pkg-4' && mauName()) t += ' — mẫu: '+mauName(); if(id==='pkg-8' && mauName2()) t += ' — mẫu: '+mauName2(); return t; });
     var t = 'Tôi đã chuyển khoản thành công '+money(k.total)+' cho: ' + parts.join(' + ');
-    if(k.units>=2) t += '. Tạm tính '+money(k.sub)+(k.ex?' (gồm '+k.ex+' mẫu thêm của Gói 4)':'')+', đã giảm '+Math.round(k.rate*100)+'% (−'+money(k.disc)+') khi mua '+k.units+' gói/mẫu'+(c.indexOf('pkg-10')<0?', và nhận tặng bộ đề thi mô phỏng 4 cấp':'');
+    if(k.units>=2) t += '. Tạm tính '+money(k.sub)+(k.ex?' (gồm '+k.ex+' mẫu thêm của Gói 4)':'')+', đã giảm '+Math.round(k.rate*100)+'% (−'+money(k.disc)+') khi mua '+k.units+' gói/mẫu';
     return t + '. Đây là email nhận tài liệu của tôi: ' + em;
   }
   function renderCalc(){
@@ -1158,7 +1172,7 @@ body{background:
   }
   function renderUp(){
     var list=UPORDER.filter(function(id){return id!==current && !SOLD[id];});
-    var uu=cart().length+extraMau(); document.getElementById('dUpHint').textContent = uu>=2 ? 'Bạn đang mua '+uu+' gói/mẫu: được giảm '+(uu>=3?15:10)+'% tổng hoá đơn và tặng bộ đề thi mô phỏng 4 cấp. Bấm lại gói đã thêm để bỏ.' : 'Thêm 1 gói nữa là được giảm 10% tổng hoá đơn (3 gói giảm 15%) và tặng bộ đề thi mô phỏng 4 cấp.';
+    var uu=cart().length+extraMau(); document.getElementById('dUpHint').textContent = uu>=2 ? 'Bạn đang mua '+uu+' gói/mẫu: được giảm '+(uu>=3?15:10)+'% tổng hoá đơn. Bấm lại gói đã thêm để bỏ.' : 'Thêm 1 gói nữa là được giảm 10% tổng hoá đơn (3 gói giảm 15%).';
     document.getElementById('dUp').innerHTML=list.map(function(id){
       var p=byId[id], on=addons.indexOf(id)>=0;
       return '<div class="u'+(on?' on':'')+'"><span class="th" style="'+thumbOf(p)+'"></span><div class="tx"><b>'+esc(SHORT[id]||p.name)+'</b><span>'+(p.bonus?esc(p.bonus):'Thanh toán 1 lần, dùng mãi mãi')+'</span></div><span class="pr">'+p.price+'đ</span><button type="button" class="ad" data-add="'+id+'">'+(on?'Đã thêm':'+ Thêm')+'</button></div>';
@@ -1166,7 +1180,7 @@ body{background:
   }
   function renderGifts(){
     var c=cart(), g=giftsFor(c);
-    document.getElementById('dGifts').innerHTML='<b>Quà tặng kèm đơn của bạn</b><ul>'+g.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'+((c.length+extraMau())<2?'<div class="more">Thêm 1 gói nữa để được giảm 10% (3 gói giảm 15%) và nhận bộ đề thi mô phỏng 4 cấp.</div>':'');
+    document.getElementById('dGifts').innerHTML='<b>Quà tặng kèm đơn của bạn</b><ul>'+g.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'+((c.length+extraMau())<2?'<div class="more">Thêm 1 gói nữa để được giảm 10% (3 gói giảm 15%).</div>':'');
   }
   function refresh(){
     pick.querySelectorAll('.d-opt').forEach(function(o){o.classList.toggle('on', o.getAttribute('data-id')===current);});
