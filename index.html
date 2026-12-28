@@ -879,6 +879,19 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
 
 .plan[data-plan=pkg-14] .plan-img{aspect-ratio:auto}
 .plan[data-plan=pkg-14] .zoom{display:none!important}
+
+#mien-phi{margin-top:28px}
+
+.gift-strip{margin:0 0 14px;padding:12px 16px;border-radius:16px;background:rgba(255,246,232,.96);color:#2A1A55;font-size:14.5px;line-height:1.5;border:2px solid #FFD36B}
+.d-gift .g-p{font-size:14px;margin:0 0 10px}
+.d-gift .g-btns{display:flex;flex-direction:column;gap:8px}
+.d-gift .g-btns .btn{width:100%;text-align:center}
+.topbar .wrap{justify-content:center;text-align:center}
+
+#drawer .btn-ghost{color:#2A1A55!important;background:#fff!important;border:2px solid #FFB3C7!important;font-weight:800}
+
+#dPreview{color:#fff!important}
+#dPreview *{color:#fff!important}
 </style>
 </head>
 <body>
@@ -896,7 +909,7 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
     <button class="btn btn-primary btn-sm" data-buy="pkg-4">Mua ngay</button>
   </div>
 </nav>
-<div class="topbar"><div class="wrap"><span>Vào nhóm Zalo nhận tài liệu miễn phí · Mua 2 gói giảm 10%, 3 gói giảm 15%</span><a href="https://zalo.me/g/a6aovn37fel41l7ernfo" target="_blank" rel="noopener">Vào nhóm ngay</a></div></div>
+<div class="topbar"><div class="wrap"><span>🎁 Mua bất kỳ gói nào được tặng Phòng thi thử HSK + nhóm Zalo tài liệu · Mua 2 gói giảm 10%, 3 gói giảm 15%</span></div></div>
 
 <header class="hero" id="top"><svg class="cosmos" viewBox="0 0 390 760" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs><filter id="paint" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
 <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
@@ -918,8 +931,6 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
       <h1>Soạn bài giảng tương tác trong vài phút, không cần biết code</h1>
       <p class="lead">Bộ Skill chạy trên Claude AI do Trâm tự xây và dùng hằng ngày để dạy lớp. Bạn gõ yêu cầu bằng tiếng Việt, nhận ngay bài giảng có trò chơi, audio và thẻ từ vựng.</p>
       <div class="hero-ctas">
-        <a href="https://zalo.me/g/a6aovn37fel41l7ernfo" target="_blank" rel="noopener" class="btn btn-zalo"><span class="zl-ico">🎁</span><span class="zl-txt"><b>Vào nhóm Zalo</b><small>Nhận tài liệu miễn phí</small></span></a>
-<a href="https://zalo.me/g/anhtatz0f10a7gva0knu" target="_blank" rel="noopener" class="btn btn-zalo btn-zalo2"><span class="zl-ico">🚀</span><span class="zl-txt"><b>Vào nhóm Zalo</b><small>Học AI thực chiến cho giáo viên</small></span></a>
         <a href="#bang-gia" class="btn btn-gold">Xem các gói và giá</a>
       </div>
       <div class="hero-stats">
@@ -964,15 +975,6 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
       <p>Tất cả các gói đều thanh toán một lần, dùng mãi mãi, không giới hạn số bài, số lớp.</p>
     </div>
 
-    <div class="freebox" id="mien-phi">
-      <span class="fb-tag">MIỄN PHÍ</span>
-      <div class="fb-body">
-        <h3>Phòng thi thử HSK <small>(bộ đề mô phỏng HSK1–4, form 3.0)</small></h3>
-        <p>Thi như thật: bài nghe phát liên tục, đồng hồ đếm ngược, hết giờ tự nộp bài, có điểm và đáp án ngay. Ai muốn dùng chỉ cần tham gia nhóm Zalo của Trâm là nhận được, không cần mua gói nào. Ngoài ra có thư mục tài liệu miễn phí để tải về dùng ngay.</p>
-        <div class="fb-btns"><a class="btn btn-primary" href="https://zalo.me/g/a6aovn37fel41l7ernfo" target="_blank" rel="noopener">Vào nhóm Zalo nhận miễn phí</a><a class="btn btn-drive" href="https://drive.google.com/drive/folders/17peEHrzO0KO6bt1j-mJnpOFZ9aNzXLbI?usp=drive_link" target="_blank" rel="noopener">📂 Tải tài liệu miễn phí</a></div>
-      </div>
-    </div>
-
     <div class="filters" id="filters">
       
       <button class="on" data-f="all">Tất cả gói</button>
@@ -986,6 +988,7 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
       <button data-f="diemdanh">Điểm danh lớp</button>
       <button data-f="treem">Dạy trẻ em</button>
     </div>
+<div class="gift-strip">🎁 <b>Quà tặng khi mua bất kỳ gói nào:</b> Phòng thi thử HSK (bộ đề HSK1–6, form 3.0) + vào nhóm Zalo nhận tài liệu. Sau khi thanh toán, bạn nhận quà ở cuối bước thanh toán.</div>
 <div class="sb-note" id="sbNote"></div>
 
     <div class="plans" id="plans"></div>
@@ -1167,6 +1170,15 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
       <div class="status" id="dStatus"></div>
       <div class="hint">Nếu app không tự mở, hãy mở Zalo, tìm SĐT <b>0969021697</b> rồi dán tin nhắn gửi cho Trâm.</div>
     </div></div>
+    <div class="d-step d-gift"><span class="n">🎁</span><div class="c">
+      <h4>Quà tặng của bạn sau khi chuyển khoản</h4>
+      <p class="g-p">Vào nhóm Zalo để nhận Phòng thi thử HSK và tài liệu miễn phí.</p>
+      <div class="g-btns">
+        <a class="btn btn-primary" href="https://zalo.me/g/a6aovn37fel41l7ernfo" target="_blank" rel="noopener">Vào nhóm Zalo nhận quà</a>
+        <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/17peEHrzO0KO6bt1j-mJnpOFZ9aNzXLbI?usp=drive_link" target="_blank" rel="noopener">📂 Tải tài liệu miễn phí</a>
+        <a class="btn btn-ghost" href="https://zalo.me/g/anhtatz0f10a7gva0knu" target="_blank" rel="noopener">🚀 Nhóm khoá học làm AI cho giáo viên</a>
+      </div>
+    </div></div>
   </div>
 </aside>
 
@@ -1181,11 +1193,11 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
      list:['1. Soạn tiết dạy','2. Ôn bài cũ','3. Lịch ôn tập','4. Luyện chỗ hay nhầm','5. Kiểm tra nhanh giữa giờ','6. Phiếu cho lớp không đều','7. Chữa bài'],
      ribbon:['Mới · Dùng cho mọi môn','blush'],
      pkgMsg:'Bộ 7 skill cho giáo viên tiếp cận AI (129.000đ)', demos:[]},
-    {id:'pkg-10', no:9, zh:'考', name:'Phòng thi thử HSK (bộ đề mô phỏng HSK1–4, form 3.0)', price:'299.000', tags:['thi','hsk3'],
-     desc:'Phòng thi thử HSK online với bộ đề mô phỏng HSK1–4 theo form 3.0, giúp học sinh làm quen cấu trúc đề và luyện thi sát thực tế.',
-     list:['Thi thật như phòng thi: bài nghe phát liên tục, đồng hồ đếm ngược từng phần, hết giờ tự nộp bài','Chế độ luyện tập: nghe lại từng câu, tự chọn thời gian, chọn riêng từng kỹ năng','Nộp bài có điểm ngay, kèm đáp án, lời thoại và giải thích từng câu','Đề được bổ sung dần theo từng cấp HSK1–4'],
+    {id:'pkg-10', no:9, zh:'考', name:'Phòng thi thử HSK (bộ đề mô phỏng HSK1–6, form 3.0)', price:'299.000', tags:['thi','hsk3'],
+     desc:'Phòng thi thử HSK online với bộ đề mô phỏng HSK1–6 theo form 3.0, giúp học sinh làm quen cấu trúc đề và luyện thi sát thực tế.',
+     list:['Thi thật như phòng thi: bài nghe phát liên tục, đồng hồ đếm ngược từng phần, hết giờ tự nộp bài','Chế độ luyện tập: nghe lại từng câu, tự chọn thời gian, chọn riêng từng kỹ năng','Nộp bài có điểm ngay, kèm đáp án, lời thoại và giải thích từng câu','Đề được bổ sung dần theo từng cấp HSK1–6'],
      ribbon:['Mới ra mắt','blush'],
-     pkgMsg:'Phòng thi thử HSK, bộ đề mô phỏng HSK1–4 theo form 3.0 (299.000đ)', demos:[]},
+     pkgMsg:'Phòng thi thử HSK, bộ đề mô phỏng HSK1–6 theo form 3.0 (299.000đ)', demos:[]},
     {id:'pkg-9', no:8, zh:'页', name:'Tạo link profile giáo viên (làm sẵn cho bạn)', price:'589.000', tags:['profile','moimon'],
       desc:'Trang giới thiệu giáo viên riêng chỉ bằng một đường link, được tạo sẵn cho bạn theo đúng giao diện và sở thích của bạn, giúp phụ huynh và học viên hiểu về bạn trước khi nhắn tin.',
       list:['Tạo sẵn riêng cho bạn: làm theo đúng giao diện và sở thích của bạn, không dùng mẫu chung','Có hướng dẫn cài đặt từng bước, bạn dùng được ngay mà không cần biết code','Ảnh giáo viên và thông tin: họ tên, chuyên môn, bằng cấp, chứng chỉ, kinh nghiệm, phong cách dạy','Phần nghe giáo viên tự giới thiệu bằng tiếng Trung, có xem lời thoại','Nút nhắn Zalo cố định và chọn nhóm học viên phù hợp: người mới, người đi làm, ôn thi HSK, lớp nhỏ'],
@@ -1245,7 +1257,7 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
      pkgMsg:'Skill soạn giáo trình 3.0 mới nhất (529.000đ)', demos:[]}
   ];
   var SOLD = {'pkg-3':1,'pkg-1':1};
-  var ORDER = ['pkg-4','pkg-11','pkg-14','pkg-12','pkg-2','pkg-9','pkg-5','pkg-13','pkg-8','pkg-7','pkg-3','pkg-1'];
+  var ORDER = ['pkg-4','pkg-11','pkg-14','pkg-2','pkg-12','pkg-9','pkg-5','pkg-13','pkg-8','pkg-7','pkg-3','pkg-1'];
   var byId = {}; PLANS.forEach(function(p){ byId[p.id]=p; });
 
   var esc = function(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); };
@@ -1299,7 +1311,7 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
   }).join('');
 
     // overview: liệt kê tất cả các gói ngay đầu trang
-  var SHORT = {'pkg-14':'Bộ 40 game ôn bài','pkg-13':'Học từ vựng chữ Hán (bản làm sẵn)','pkg-12':'Bộ 7 skill cho giáo viên tiếp cận AI','pkg-11':'Quản lý lớp học toàn diện, thông minh','pkg-7':'Giao bài tập trên sách bài tập HSK1–3','pkg-4':'Soạn giáo trình HSK 3.0 (mới nhất)','pkg-3':'Giáo trình HSK 3.0 + quản lý bài tập','pkg-2':'Giao & quản lý bài tập','pkg-1':'Bộ Skill HSK1–5 (khung 2.0)','pkg-5':'Học – nhớ từ vựng theo 6 bước','pkg-8':'Dạy tiếng Trung cho trẻ em','pkg-9':'Tạo link profile giáo viên','pkg-10':'Phòng thi thử HSK (HSK1–4, form 3.0)'};
+  var SHORT = {'pkg-14':'Bộ 40 game ôn bài','pkg-13':'Học từ vựng chữ Hán (bản làm sẵn)','pkg-12':'Bộ 7 skill cho giáo viên tiếp cận AI','pkg-11':'Quản lý lớp học toàn diện, thông minh','pkg-7':'Giao bài tập trên sách bài tập HSK1–3','pkg-4':'Soạn giáo trình HSK 3.0 (mới nhất)','pkg-3':'Giáo trình HSK 3.0 + quản lý bài tập','pkg-2':'Giao & quản lý bài tập','pkg-1':'Bộ Skill HSK1–5 (khung 2.0)','pkg-5':'Học – nhớ từ vựng theo 6 bước','pkg-8':'Dạy tiếng Trung cho trẻ em','pkg-9':'Tạo link profile giáo viên','pkg-10':'Phòng thi thử HSK (HSK1–6, form 3.0)'};
   var KIND = {'pkg-14':'Game ôn bài','pkg-13':'Từ vựng','pkg-12':'Skill AI','pkg-11':'Điểm danh','pkg-7':'Bài tập','pkg-4':'Giáo trình','pkg-3':'Giáo trình','pkg-2':'Bài tập','pkg-1':'Soạn bài','pkg-5':'Từ vựng','pkg-8':'Trẻ em','pkg-9':'Profile','pkg-10':'Đề thi'};
   document.getElementById('ovCount').textContent = ORDER.length + ' gói · bấm ảnh để xem chi tiết';
   function reviewOf(id){
@@ -1709,7 +1721,7 @@ html{background-color:#2230C8!important;background-image:radial-gradient(520px 4
     if(!shown && window.pageYOffset>120){ shown=true; fab.hidden=false; setTimeout(showTip,700); }
     if(shown) fab.classList.toggle('hide',!!busy());
   },{passive:true});
-  setInterval(function(){ if(shown) showTip(); },18000);
+  
   btn.addEventListener('click',function(e){ e.stopPropagation(); tip.hidden=true; menu.hidden=!menu.hidden; });
   tip.addEventListener('click',function(){ tip.hidden=true; menu.hidden=false; });
   document.addEventListener('click',function(e){ if(!menu.hidden && !fab.contains(e.target)) menu.hidden=true; });
